@@ -1,0 +1,16 @@
+{
+  "models": {
+    "codex": {
+      "plan": { "model": "gpt-6.3-astra", "effort": "high" },
+      "execute": { "model": "gpt-6.3-astra", "effort": "medium" },
+      "research": { "model": "gpt-6.3-astra", "effort": "medium" },
+      "review": { "model": "gpt-6.3-astra", "effort": "medium" },
+      "debug": { "model": "gpt-6.3-astra", "effort": "medium" },
+      "verify": { "model": "gpt-6.3-astra", "effort": "medium" },
+      "codebase-map": { "model": "gpt-6-luna", "effort": "low" }
+    }
+  },
+  "testing": {
+    "webapp": true
+  }
+}
